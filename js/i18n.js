@@ -1,0 +1,167 @@
+/* ==========================================================================
+   Walkie-Talkie Pro — Internationalization (i18n)
+   ========================================================================== */
+
+const DICTIONARY = {
+  en: {
+    nav_radio: 'Radio',
+    nav_channels: 'Channels',
+    nav_contacts: 'Contacts',
+    nav_settings: 'Settings',
+    ptt_press: 'HOLD TO TALK',
+    ptt_tap_latch: 'TAP TO TALK',
+    ptt_talking: 'TRANSMITTING',
+    ptt_release: 'Release to end',
+    ptt_tap_stop: 'Tap to stop',
+    ptt_receiving: 'RECEIVING',
+    ptt_busy: 'CHANNEL BUSY',
+    ptt_muted: 'MIC MUTED',
+    ptt_listen_only: 'TAP FOR MIC',
+    status_ready: 'STANDBY',
+    status_connecting: 'CONNECTING',
+    status_reconnecting: 'RECONNECTING',
+    status_offline: 'OFFLINE',
+    dock_mic: 'Mic',
+    dock_speaker: 'Speaker',
+    dock_latch: 'Hands-Free',
+    dock_vad: 'Auto VAD',
+    dock_share: 'Invite',
+    channels_title: 'Channels',
+    channels_sub: 'Public frequencies, private rooms & group voice',
+    create_channel: 'Create Channel',
+    join_code: 'Join by Code',
+    contacts_title: 'Contacts & Direct',
+    contacts_sub: 'Friends, direct 1-to-1 voice calls & call history',
+    settings_title: 'Settings',
+    settings_sub: 'Audio, profile, network TURN, themes & diagnostics',
+    members: 'Members',
+    chat: 'Chat',
+    online: 'online',
+    offline_banner: 'You are offline. Reconnecting automatically when network returns...'
+  },
+  hi: {
+    nav_radio: 'रेडियो',
+    nav_channels: 'चैनल',
+    nav_contacts: 'संपर्क',
+    nav_settings: 'सेटिंग्स',
+    ptt_press: 'दबाकर बोलें',
+    ptt_tap_latch: 'बोलने के लिए टैप',
+    ptt_talking: 'बोल रहे हैं',
+    ptt_release: 'बंद करने को छोड़ें',
+    ptt_tap_stop: 'रोकने को टैप करें',
+    ptt_receiving: 'सुन रहे हैं',
+    ptt_busy: 'चैनल व्यस्त है',
+    ptt_muted: 'माइक म्यूट है',
+    ptt_listen_only: 'माइक चालू करें',
+    status_ready: 'तैयार',
+    status_connecting: 'कनेक्ट हो रहा है',
+    status_reconnecting: 'पुनः कनेक्ट हो रहा है',
+    status_offline: 'ऑफ़लाइन',
+    dock_mic: 'माइक',
+    dock_speaker: 'स्पीकर',
+    dock_latch: 'हैंड्स-फ़्री',
+    dock_vad: 'ऑटो VAD',
+    dock_share: 'आमंत्रित करें',
+    channels_title: 'चैनल',
+    channels_sub: 'पब्लिक फ़्रीक्वेंसी, प्राइवेट रूम और ग्रुप वॉयस',
+    create_channel: 'नया चैनल',
+    join_code: 'कोड से जुड़ें',
+    contacts_title: 'संपर्क और डायरेक्ट कॉल',
+    contacts_sub: 'मित्र, 1-टू-1 प्राइवेट कॉल और कॉल हिस्ट्री',
+    settings_title: 'सेटिंग्स',
+    settings_sub: 'ऑडियो, प्रोफ़ाइल, TURN नेटवर्क, थीम और डायग्नोस्टिक्स',
+    members: 'सदस्य',
+    chat: 'चैट',
+    online: 'ऑनलाइन',
+    offline_banner: 'आप ऑफ़लाइन हैं। नेटवर्क आने पर स्वतः कनेक्ट होगा...'
+  },
+  es: {
+    nav_radio: 'Radio',
+    nav_channels: 'Canales',
+    nav_contacts: 'Contactos',
+    nav_settings: 'Ajustes',
+    ptt_press: 'MANTÉN PARA HABLAR',
+    ptt_tap_latch: 'TOCA PARA HABLAR',
+    ptt_talking: 'TRANSMITIENDO',
+    ptt_release: 'Suelta para terminar',
+    ptt_tap_stop: 'Toca para detener',
+    ptt_receiving: 'RECIBIENDO',
+    ptt_busy: 'CANAL OCUPADO',
+    ptt_muted: 'MIC SILENCIADO',
+    ptt_listen_only: 'ACTIVAR MIC',
+    status_ready: 'LISTO',
+    status_connecting: 'CONECTANDO',
+    status_reconnecting: 'RECONECTANDO',
+    status_offline: 'SIN CONEXIÓN',
+    dock_mic: 'Mic',
+    dock_speaker: 'Altavoz',
+    dock_latch: 'Manos Libres',
+    dock_vad: 'Auto VAD',
+    dock_share: 'Invitar',
+    channels_title: 'Canales',
+    channels_sub: 'Frecuencias públicas, salas privadas y voz en grupo',
+    create_channel: 'Crear Canal',
+    join_code: 'Unirse con Código',
+    contacts_title: 'Contactos y Directos',
+    contacts_sub: 'Amigos, llamadas privadas 1-a-1 e historial',
+    settings_title: 'Ajustes',
+    settings_sub: 'Audio, perfil, servidor TURN, temas y diagnóstico',
+    members: 'Miembros',
+    chat: 'Chat',
+    online: 'en línea',
+    offline_banner: 'Sin conexión. Reconectando automáticamente...'
+  },
+  fr: {
+    nav_radio: 'Radio',
+    nav_channels: 'Canaux',
+    nav_contacts: 'Contacts',
+    nav_settings: 'Paramètres',
+    ptt_press: 'MAINTENIR POUR PARLER',
+    ptt_tap_latch: 'TOUCHER POUR PARLER',
+    ptt_talking: 'ÉMISSION',
+    ptt_release: 'Relâcher pour finir',
+    ptt_tap_stop: 'Toucher pour arrêter',
+    ptt_receiving: 'RÉCEPTION',
+    ptt_busy: 'CANAL OCCUPÉ',
+    ptt_muted: 'MICRO COUPÉ',
+    ptt_listen_only: 'ACTIVER MICRO',
+    status_ready: 'PRÊT',
+    status_connecting: 'CONNEXION',
+    status_reconnecting: 'RECONNEXION',
+    status_offline: 'HORS LIGNE',
+    dock_mic: 'Micro',
+    dock_speaker: 'Haut-parleur',
+    dock_latch: 'Mains libres',
+    dock_vad: 'Auto VAD',
+    dock_share: 'Inviter',
+    channels_title: 'Canaux',
+    channels_sub: 'Fréquences publiques, salons privés et voix de groupe',
+    create_channel: 'Créer un canal',
+    join_code: 'Rejoindre par code',
+    contacts_title: 'Contacts et Direct',
+    contacts_sub: 'Amis, appels privés 1-à-1 et historique',
+    settings_title: 'Paramètres',
+    settings_sub: 'Audio, profil, TURN, thèmes et diagnostic',
+    members: 'Membres',
+    chat: 'Chat',
+    online: 'en ligne',
+    offline_banner: 'Vous êtes hors ligne. Reconnexion automatique...'
+  }
+};
+
+let currentLang = 'en';
+
+export function setLanguage(lang) {
+  currentLang = DICTIONARY[lang] ? lang : 'en';
+  if (typeof document !== 'undefined') {
+    document.documentElement.lang = currentLang;
+  }
+}
+
+export function getLanguage() {
+  return currentLang;
+}
+
+export function t(key) {
+  return DICTIONARY[currentLang]?.[key] || DICTIONARY.en[key] || key;
+}
